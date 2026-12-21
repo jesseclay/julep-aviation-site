@@ -168,7 +168,7 @@ ${page.body.trim()}
 </main>
 <section class="cta">
   <div class="wrap">
-    <h2>${onAvailability ? 'Call about hangar availability' : 'Looking for long-term hangar space?'}</h2>
+    <h2>${onAvailability ? 'Call about hangar availability' : 'Looking for <span class="nowrap">long-term</span> hangar space?'}</h2>
     <p>${page.cta}</p>
     <p class="actions">${call}${onAvailability ? '' : link('hangar-availability', CTA, 'btn btn-line')}</p>
   </div>

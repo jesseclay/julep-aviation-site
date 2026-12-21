@@ -27,6 +27,7 @@ a:hover { color: var(--steel-dark); }
 .tint { background: var(--floor); }
 .lead { font-size: clamp(1.2rem, 1.1rem + .4vw, 1.4rem); line-height: 1.5; max-width: 40em; }
 .measure { max-width: 42em; }
+.nowrap { white-space: nowrap; }
 .note { font-size: 1rem; color: #4d5563; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 1rem; top: 1rem; z-index: 10; background: #fff; padding: .5rem 1rem; }
