@@ -1,0 +1,23 @@
+{
+  "mode": "preview",
+  "previewUrl": "https://jesseclay.github.io/julep-aviation-site/",
+  "liveUrl": "https://www.julepaviation.com/",
+
+  "phoneDisplay": "(512) 666-0767",
+  "phoneLink": "+15126660767",
+
+  "facts": {
+    "openSpots": "",
+    "largestAircraft": "",
+    "doorClearHeight": "",
+    "leaseRange": "",
+    "moveIn": "",
+    "fuelPolicy": ""
+  },
+
+  "email": "",
+  "hours": "",
+  "hoursForGoogle": "",
+  "formEndpoint": "",
+  "googleAnalyticsId": ""
+}

@@ -1,0 +1,17 @@
+{
+  "hangar-entrance": {"w": 1600, "h": 1097, "alt": "Front entrance of the Julep Aviation hangar: a two-story glass wall framed in wood-tone panels, with steps up from the parking lot"},
+  "hangar-open-at-dusk": {"w": 1600, "h": 979, "alt": "Julep Aviation hangar at dusk with a 100-foot door open, showing red steel beams, a red bush plane, a red and black jet and a yellow light-sport airplane inside"},
+  "hangar-interior": {"w": 1600, "h": 1067, "alt": "Hangar interior with a glossy light gray floor, a yellow ICON A5 in the foreground and an American flag on the far wall"},
+  "hangar-door-operators": {"w": 1600, "h": 2400, "alt": "Inside of a closed hangar door, with two motorized door operators mounted low on the white panels"},
+  "jet-in-hangar": {"w": 1600, "h": 1067, "alt": "Red and black Cirrus Vision Jet parked beneath a Texas flag inside the hangar"},
+  "xcub-in-hangar": {"w": 1600, "h": 1857, "alt": "Red and black CubCrafters XCub on large tires in front of a hanging American flag"},
+  "light-sport-in-hangar": {"w": 1600, "h": 1066, "alt": "Yellow ICON A5 parked in front of a Texas flag on the hangar wall"},
+  "jet-facing-apron": {"w": 1600, "h": 1067, "alt": "Red and black jet pointed out the open hangar door toward the apron, with the white walls of the lounge at right"},
+  "lounge-hangar-view": {"w": 1600, "h": 1067, "alt": "Private lounge with gray sofas and a bar cart, looking through a glass roll-up door into the hangar and out to the apron"},
+  "lounge": {"w": 1600, "h": 1067, "alt": "Private lounge with gray modular sofas, yellow pillows and a glass roll-up door facing the apron"},
+  "kitchen-counter": {"w": 1600, "h": 1067, "alt": "Kitchen counter with a veined stone backsplash, coffee maker, sink and built-in stainless steel appliances"},
+  "kitchen": {"w": 1600, "h": 1067, "alt": "Kitchen with a glass-front stainless steel refrigerator, dark blue cabinets and a veined stone counter"},
+  "bathroom": {"w": 1600, "h": 1067, "alt": "Bathroom with a backlit mirror, gray herringbone tile and a wide white sink"},
+  "laundry": {"w": 1600, "h": 1067, "alt": "Stacked washer and dryer beside a black refrigerator and freezer, next to the open hangar door"},
+  "hangar-at-sunset": {"w": 1600, "h": 1067, "alt": "Sunset through the open hangar door, with a silver roadster and a red and black jet on the polished floor"}
+}
